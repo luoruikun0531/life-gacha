@@ -1,3 +1,8 @@
+---
+name: life-gacha
+description: A daily gacha skill — draw a random activity each morning, check in at night, and get a weekly summary. Adds a little surprise to every day.
+---
+
 # Life Gacha
 
 This skill is invoked when the user types `/life-gacha`, or says anything related to drawing a card, evening check-in, or weekly review.
